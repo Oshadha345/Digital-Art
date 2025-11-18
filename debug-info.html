@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debug Info - AI Color Grading Studio</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #00ff00;
+        }
+        .debug-box {
+            background: #000;
+            border: 2px solid #00ff00;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        h1 { color: #00ffff; }
+        h2 { color: #ffff00; }
+        .instruction {
+            background: #333;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #00ff00;
+        }
+        code {
+            background: #222;
+            padding: 2px 6px;
+            border-radius: 3px;
+            color: #ff6b6b;
+        }
+        .success { color: #00ff00; }
+        .error { color: #ff0000; }
+        .warning { color: #ffaa00; }
+    </style>
+</head>
+<body>
+    <h1>🐛 Debug Guide - AI Color Grading Studio</h1>
+    
+    <div class="debug-box">
+        <h2>Problem: Loading Screen Stuck</h2>
+        <p class="warning">Symptom: "AI is analyzing your image... Applying color theory principles" stays visible indefinitely</p>
+    </div>
+
+    <div class="debug-box">
+        <h2>✅ Fixes Applied</h2>
+        <ul>
+            <li class="success">Added try-catch error handling</li>
+            <li class="success">Added console logging at each step</li>
+            <li class="success">Ensured loading overlay is removed even on error</li>
+            <li class="success">Added image load error handling</li>
+            <li class="success">Added selection validation</li>
+        </ul>
+    </div>
+
+    <div class="debug-box">
+        <h2>📋 How to Debug</h2>
+        
+        <div class="instruction">
+            <strong>Step 1: Open Browser Console</strong><br>
+            Press <code>F12</code> or <code>Right-click → Inspect → Console tab</code>
+        </div>
+
+        <div class="instruction">
+            <strong>Step 2: Clear Console</strong><br>
+            Click the 🚫 clear button in the console
+        </div>
+
+        <div class="instruction">
+            <strong>Step 3: Reload the Page</strong><br>
+            Press <code>Ctrl + R</code> or <code>F5</code>
+        </div>
+
+        <div class="instruction">
+            <strong>Step 4: Upload Image and Analyze</strong><br>
+            You should see these console messages:
+            <ul>
+                <li>"AI Color Grading Studio initialized"</li>
+                <li>"Image loaded successfully: [width] x [height]"</li>
+                <li>"Starting analysis with: { emotion: ..., genre: ..., ... }"</li>
+                <li>"Image data extracted [width] x [height]"</li>
+                <li>"AI analysis complete"</li>
+                <li>"Canvas setup complete"</li>
+                <li>"Graded preview updated"</li>
+                <li>"Preview setup complete"</li>
+                <li>"Analysis complete, showing preview"</li>
+            </ul>
+        </div>
+
+        <div class="instruction">
+            <strong>Step 5: Check for Errors</strong><br>
+            If you see <span class="error">red error messages</span>, that's the problem!<br>
+            Common issues:
+            <ul>
+                <li><span class="error">TypeError: Cannot read property 'grading' of undefined</span> - AI analysis failed</li>
+                <li><span class="error">SecurityError: Canvas tainted by cross-origin data</span> - CORS issue with image</li>
+                <li><span class="error">Failed to execute 'getImageData' on 'CanvasRenderingContext2D'</span> - Canvas issue</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="debug-box">
+        <h2>🔧 Quick Fixes to Try</h2>
+        
+        <div class="instruction">
+            <strong>1. Hard Refresh the Page</strong><br>
+            Press <code>Ctrl + Shift + R</code> (or <code>Cmd + Shift + R</code> on Mac)<br>
+            This clears the browser cache and loads fresh code
+        </div>
+
+        <div class="instruction">
+            <strong>2. Try a Different Image</strong><br>
+            • Use a JPG or PNG file (not WebP)<br>
+            • Keep file size under 5MB<br>
+            • Avoid very large images (over 4000x4000 pixels)<br>
+            • Make sure it's from your local computer, not a URL
+        </div>
+
+        <div class="instruction">
+            <strong>3. Make Selections Before Analyzing</strong><br>
+            • Click at least ONE option from each category:<br>
+            &nbsp;&nbsp;- Emotion (e.g., "Calm & Peaceful")<br>
+            &nbsp;&nbsp;- Genre (e.g., "Cinematic")<br>
+            &nbsp;&nbsp;- Time of Day (e.g., "Golden Hour")<br>
+            &nbsp;&nbsp;- Color Harmony (e.g., "Complementary")
+        </div>
+
+        <div class="instruction">
+            <strong>4. Try a Different Browser</strong><br>
+            If it still doesn't work, try:<br>
+            • Chrome (recommended)<br>
+            • Edge<br>
+            • Firefox
+        </div>
+    </div>
+
+    <div class="debug-box">
+        <h2>🎯 Test with Simple Image</h2>
+        <p>Create a simple test image:</p>
+        <div class="instruction">
+            1. Open Paint or any image editor<br>
+            2. Create a small image (500x500 pixels)<br>
+            3. Fill with any color<br>
+            4. Save as <code>test.jpg</code><br>
+            5. Try uploading that
+        </div>
+    </div>
+
+    <div class="debug-box">
+        <h2>📞 What to Report</h2>
+        <p>If it still doesn't work, copy and send:</p>
+        <div class="instruction">
+            1. All console messages (right-click in console → Save as...)<br>
+            2. Your browser name and version<br>
+            3. Image file size and dimensions<br>
+            4. Which selections you made (emotion, genre, etc.)
+        </div>
+    </div>
+
+    <div class="debug-box">
+        <h2>🔙 Back to Application</h2>
+        <p><a href="index.html" style="color: #00ffff; font-size: 18px;">← Return to AI Color Grading Studio</a></p>
+    </div>
+
+    <div class="debug-box">
+        <h2>💡 Expected Behavior</h2>
+        <div class="instruction">
+            <strong>Timeline:</strong><br>
+            • Loading overlay appears<br>
+            • Shows "AI is analyzing..." message<br>
+            • <span class="success">After 1.5 seconds, loading should disappear</span><br>
+            • Preview section appears with before/after slider<br>
+            • You can adjust sliders and see changes in real-time
+        </div>
+    </div>
+
+    <footer style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #333; color: #666;">
+        <p>Debug Guide for EF528 Digital Art - AI Color Grading Studio</p>
+        <p>Last Updated: November 19, 2025</p>
+    </footer>
+</body>
+</html>
